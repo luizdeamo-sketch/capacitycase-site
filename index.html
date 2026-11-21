@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Luiz Amo · Torre de Controle do Negócio | Capacity Case</title>
-<meta name="description" content="O fim da 6x1 vai mexer no seu quadro. Eu calculo quantas pessoas a sua operação precisa, e quanto custa, com o Capacity360. 15 anos na aviação. 30 minutos de conversa, sem custo.">
-<meta property="og:title" content="Luiz Amo · Torre de Controle do Negócio | Capacity Case">
-<meta property="og:description" content="O fim da 6x1 vai mexer no seu quadro. Eu calculo quantas pessoas a sua operação precisa, e quanto custa.">
+<title>Luiz Amo · Dimensionamento e custo da operação | Capacity Case</title>
+<meta name="description" content="Fim da 6x1: quantas pessoas a sua operação precisa com 42 e 40 horas, e quanto custa. Raio-X da 6x1 em 5 dias úteis. 15 anos dimensionando equipes na aviação. Conversa de 30 minutos sem custo.">
+<meta property="og:title" content="Quantas pessoas a sua operação precisa, e quanto custa · Luiz Amo | Capacity Case">
+<meta property="og:description" content="Fim da 6x1: o Raio-X mostra o quadro por turno com 42 e 40 horas e o custo de cada cenário, em 5 dias úteis.">
 <meta property="og:image" content="https://capacitycase.com.br/og-image.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://capacitycase.com.br/">
@@ -281,19 +281,20 @@ details p { margin-top: 10px; color: var(--texto); max-width: 95ch; }
   </div>
   <div class="heroi">
     <div>
+      <p class="faixa-6x1" style="display:inline-block;margin:0 0 14px;padding:6px 14px;border-radius:999px;background:#f6ebd2;color:#111827;font-weight:600;font-size:.95rem">Fim da 6x1: a escala 5x2 de 42 horas vale a partir de meados de dezembro de 2026.</p>
       <p class="sobrancelha quem-topo"><img src="assets/luiz-retrato-escritorio.jpg" alt="" class="avatar">Luiz Amo · Capacity Case</p>
-      <h1 style="margin-top:14px">O fim da 6x1 vai mexer no seu quadro. <em>Eu calculo quantas pessoas a sua operação precisa, e quanto custa.</em></h1>
-      <p class="lead">Fiz isso por 15 anos na aviação, para 4.200 pessoas em 61 aeroportos. Hoje faço com o Capacity360, a ferramenta da Capacity Case, em cima da sua escala. Você não precisa de mais gestão: precisa enxergar caixa e lucro.</p>
+      <h1 style="margin-top:14px">Quantas pessoas a sua operação precisa, e quanto isso custa. <em>Faço essa conta há 19 anos.</em></h1>
+      <p class="lead">15 anos na aviação: coordenei o dimensionamento de 4.900 tripulantes e de 4.200 agentes em 61 aeroportos. No Raio-X da 6x1, faço essa conta na sua operação em 5 dias úteis: quantas pessoas cada turno precisa hoje, com 42 horas e com 40 horas, e quanto cada cenário custa por ano.</p>
     </div>
     <div class="acao">
       <div class="provas" aria-label="Trajetória">
-        <div><b>R$ 340 milhões</b><span>em custos evitados na aviação</span></div>
-        <div><b>R$ 12 milhões</b><span>gerados em 2 anos na logística</span></div>
-        <div><b>4.200 pessoas</b><span>dimensionadas em 61 aeroportos</span></div>
+        <div><b>4.900 + 4.200</b><span>tripulantes e agentes dimensionados na aviação</span></div>
+        <div><b>R$ 340 milhões</b><span>em custos evitados na aviação, 2016–2021</span></div>
+        <div><b>Mais de R$ 12 milhões</b><span>gerados em 2 anos na logística</span></div>
         <div><b>19 anos</b><span>de operação</span></div>
       </div>
-      <a class="botao" href="https://wa.me/5511982917535?text=Ol%C3%A1%20Luiz%2C%20quero%20conversar%20sobre%20a%20minha%20empresa" target="_blank" rel="noopener">Conversar sobre a minha empresa</a>
-      <small>30 minutos, sem custo. Eu digo se faz sentido para você.</small>
+      <a class="botao" data-raio-x="1" href="https://wa.me/5511982917535?text=Ol%C3%A1%20Luiz%2C%20quero%20fazer%20o%20Raio-X%20da%206x1%20na%20minha%20empresa" target="_blank" rel="noopener">Fazer o Raio-X da 6x1</a>
+      <small>A conversa de 30 minutos é sem custo. Eu digo se faz sentido para você.</small>
     </div>
   </div>
 
@@ -528,13 +529,17 @@ details p { margin-top: 10px; color: var(--texto); max-width: 95ch; }
 /* Medição dos 90 dias: cada botão de WhatsApp conta um clique_whatsapp no Analytics, com o lugar do botão e a origem.
    Links das redes: capacitycase.com.br/?utm_source=linkedin (ou instagram, whatsapp). A origem também vai na mensagem: "(vim pelo linkedin)". */
 (function () {
-  var origem = '';
-  try { origem = new URLSearchParams(location.search).get('utm_source') || ''; } catch (e) {}
+  var origem = '', conteudo = '';
+  try { var q = new URLSearchParams(location.search); origem = q.get('utm_source') || ''; conteudo = q.get('utm_content') || ''; } catch (e) {}
+  /* quem vem das postagens da 6x1 (utm_content c360-*) chega com a mensagem do Raio-X da 6x1 em todos os botões */
+  var veioDa6x1 = conteudo.indexOf('c360') === 0;
+  var RAIOX = encodeURIComponent('Olá Luiz, vi o post sobre a 6x1 e quero fazer o Raio-X da 6x1 na minha empresa');
   var lugares = ['topo', 'heroi', 'fim', 'barra_celular'];
   document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function (a, i) {
+    if (veioDa6x1) a.href = 'https://wa.me/5511982917535?text=' + RAIOX;
     if (origem) a.href = a.href + encodeURIComponent(' (vim pelo ' + origem + ')');
     a.addEventListener('click', function () {
-      try { gtag('event', 'clique_whatsapp', { lugar: lugares[i] || ('botao_' + (i + 1)), origem: origem || 'direto' }); } catch (e) {}
+      try { gtag('event', 'clique_whatsapp', { lugar: lugares[i] || ('botao_' + (i + 1)), origem: origem || 'direto', conteudo: conteudo || 'nenhum' }); } catch (e) {}
     });
   });
 })();
