@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Raio-X da 6x1 · Luiz Amo | Capacity Case</title>
+<meta name="description" content="Fim da 6x1: em 5 dias úteis você sabe quantas pessoas cada turno da sua operação precisa hoje, com 42 e com 40 horas, e quanto cada cenário custa por ano. Método Capacity, 15 anos na aviação.">
+<meta property="og:title" content="Raio-X da 6x1: quantas pessoas a sua operação precisa, e quanto custa">
+<meta property="og:description" content="Quadro por turno com 42 e 40 horas, custo de cada cenário e quando contratar, em 5 dias úteis. Conversa de 30 minutos sem custo.">
+<meta property="og:image" content="https://capacitycase.com.br/og-image.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://capacitycase.com.br/6x1/">
+<meta property="og:site_name" content="Capacity Case">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://capacitycase.com.br/6x1/">
+<link rel="icon" type="image/png" href="../assets/icone-dourado.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6TNRLK5JK7"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-6TNRLK5JK7');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap">
+<style>
+/* Página do Raio-X da 6x1 (01/12/2026). Mesma marca do capacitycase.com.br: Syne + DM Sans, tinta, ouro e navy.
+   Largura cheia (375 px a 2560 px), sem largura máxima; grades que viram uma coluna no celular. Um visual só (claro). */
+:root {
+  --papel: #ffffff; --suave-fundo: #f6f6f3; --linha: #e4e6e2; --tinta: #111827; --texto: #2a3540; --suave: #5d6871;
+  --ouro: #9c7518; --ouro-tinta: #7a5a10; --ouro-claro: #d7aa42; --ouro-fundo: #f5ecd6;
+  --navy: #0d1117; --sobre-navy: #f1ede4; --sobre-navy-suave: #b9b3a6;
+  --f-titulo: "Syne", "Trebuchet MS", sans-serif; --f-texto: "DM Sans", "Segoe UI", system-ui, sans-serif;
+  color-scheme: light;
+}
+html { font-size: clamp(16px, calc(0.55vw + 9px), 21px); }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--papel); color: var(--texto); font: 1rem/1.6 var(--f-texto); }
+.dentro { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+@media (min-width: 900px) { .dentro { padding-left: max(5vw, env(safe-area-inset-left, 0px)); padding-right: max(5vw, env(safe-area-inset-right, 0px)); } }
+h1, h2, h3 { font-family: var(--f-titulo); color: var(--tinta); margin: 0; text-wrap: balance; }
+p { margin: 0; }
+a { color: var(--ouro-tinta); }
+a:focus-visible, .botao:focus-visible, summary:focus-visible { outline: 2px solid var(--ouro); outline-offset: 3px; }
+.sobrancelha { font: 600 .78rem/1 var(--f-texto); letter-spacing: .16em; text-transform: uppercase; color: var(--ouro); }
+.botao { display: inline-block; font: 600 1rem/1 var(--f-texto); padding: 16px 24px; border-radius: 999px; background: var(--tinta); color: #fff; text-decoration: none; }
+.botao:hover { background: var(--ouro-tinta); }
+.fonte { font-size: .82rem; color: var(--suave); }
+section { padding-block: clamp(40px, 6vw, 80px); border-top: 1px solid var(--linha); }
+.titulo-secao { display: grid; gap: 10px; margin-bottom: clamp(20px, 3vw, 36px); }
+.titulo-secao h2 { font-size: clamp(1.6rem, 2.6vw, 2.5rem); line-height: 1.1; }
+.grade { display: grid; gap: clamp(12px, 2vw, 24px); grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+.cartao { background: var(--suave-fundo); border-radius: 14px; padding: 20px; display: grid; gap: 8px; align-content: start; min-width: 0; }
+.cartao h3 { font-size: 1.1rem; }
+
+/* topo */
+.barra { padding-block: 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.logo img:first-child { width: 2.3rem; height: auto; }
+.logo img:last-child { height: 1rem; width: auto; filter: brightness(0); opacity: .88; }
+.pill { font: 600 .9rem/1 var(--f-texto); color: var(--tinta); text-decoration: none; border: 1px solid var(--linha); border-radius: 999px; padding: 10px 16px; }
+.heroi { padding-block: clamp(24px, 5vw, 64px) clamp(36px, 6vw, 80px); display: grid; gap: clamp(24px, 4vw, 56px); grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: center; }
+.heroi h1 { font-size: clamp(2.1rem, 4.4vw, 4.6rem); line-height: 1.04; letter-spacing: -0.015em; }
+.heroi h1 em { font-style: normal; color: var(--ouro); }
+.heroi .lead { font-size: clamp(1.05rem, 1.35vw, 1.3rem); margin-top: 18px; }
+.heroi .acao { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 26px; }
+.heroi .acao small { color: var(--suave); font-size: .9rem; }
+.faixa-lei { display: inline-block; margin-bottom: 16px; padding: 6px 14px; border-radius: 999px; background: var(--ouro-fundo); color: var(--tinta); font-weight: 600; font-size: .92rem; }
+
+/* exemplo */
+.exemplo { background: var(--papel); border: 1px solid var(--linha); border-radius: 18px; padding: clamp(16px, 2vw, 26px); box-shadow: 0 24px 60px -34px rgba(17,24,39,.35); min-width: 0; }
+.exemplo .selo { display: inline-block; font: 700 .72rem/1 var(--f-texto); letter-spacing: .12em; text-transform: uppercase; color: var(--ouro-tinta); background: var(--ouro-fundo); border-radius: 999px; padding: 6px 10px; }
+.exemplo h3 { font-size: 1.15rem; margin: 12px 0 4px; }
+.tabela { width: 100%; border-collapse: collapse; margin-top: 12px; font-variant-numeric: tabular-nums; }
+.tabela th, .tabela td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--linha); font-size: .95rem; }
+.tabela th { font: 600 .8rem/1.2 var(--f-texto); color: var(--suave); text-transform: uppercase; letter-spacing: .06em; }
+.tabela td.num { text-align: right; font-weight: 600; color: var(--tinta); }
+.tabela th.num { text-align: right; }
+.tabela tr:last-child td { border-bottom: 0; }
+.mais { color: var(--ouro-tinta); }
+
+/* método */
+.metodo { display: grid; gap: clamp(16px, 2vw, 28px); grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.lado { border-top: 3px solid var(--tinta); padding-top: 14px; display: grid; gap: 8px; }
+.lado ul { margin: 0; padding-left: 1.1rem; display: grid; gap: 4px; }
+.credencial { margin-top: clamp(20px, 3vw, 32px); padding: 16px 20px; border-left: 4px solid var(--ouro-claro); background: var(--suave-fundo); border-radius: 0 12px 12px 0; }
+
+/* entregas */
+.entregas { counter-reset: e; }
+.entregas .cartao { position: relative; padding-top: 44px; }
+.entregas .cartao::before { counter-increment: e; content: counter(e); position: absolute; top: 16px; left: 20px; font: 700 .9rem/1 var(--f-titulo); color: var(--ouro); }
+
+/* setores */
+.setores { display: flex; flex-wrap: wrap; gap: 8px; }
+.setores span { border: 1px solid var(--linha); border-radius: 999px; padding: 8px 14px; font-weight: 500; color: var(--tinta); }
+
+/* passos */
+.passos { display: grid; gap: clamp(16px, 2vw, 28px); grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
+.passo { border-top: 2px solid var(--ouro-claro); padding-top: 14px; display: grid; gap: 6px; }
+.passo .quando { font: 600 .78rem/1 var(--f-texto); letter-spacing: .12em; text-transform: uppercase; color: var(--ouro); }
+.passo h3 { font-size: 1.2rem; }
+
+/* perguntas */
+details { border-bottom: 1px solid var(--linha); padding-block: 14px; }
+summary { cursor: pointer; font: 700 1.05rem/1.3 var(--f-titulo); color: var(--tinta); list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+summary::after { content: "+"; color: var(--ouro); font-size: 1.4rem; line-height: 1; }
+details[open] summary::after { content: "–"; }
+details p { margin-top: 10px; }
+
+/* fecho */
+.fecho { background: var(--navy); color: var(--sobre-navy); border-top: 0; }
+.fecho .dentro { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px 40px; }
+.fecho h2 { color: #fff; font-size: clamp(1.6rem, 3vw, 2.8rem); line-height: 1.1; }
+.fecho p { color: var(--sobre-navy-suave); margin-top: 8px; }
+.fecho .botao { background: var(--ouro-claro); color: var(--navy); }
+.fecho .botao:hover { background: #fff; }
+footer { padding-block: 20px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: .85rem; color: var(--suave); }
+
+/* barra do celular */
+.barra-whats { display: none; }
+@media (max-width: 767px) {
+  .heroi { grid-template-columns: minmax(0, 1fr); }
+  body { padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px)); }
+  .barra-whats { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; background: var(--ouro-claro); color: var(--navy); text-align: center; font-weight: 700; text-decoration: none; padding: 16px max(16px, env(safe-area-inset-right, 0px)) calc(16px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); }
+}
+</style>
+</head>
+<body>
+
+<header class="dentro">
+  <div class="barra">
+    <a class="logo" href="../" aria-label="Capacity Case, página inicial"><img src="../assets/icone-dourado.png" alt=""><img src="../assets/wordmark-branco.png" alt="Capacity Case"></a>
+    <a class="pill" href="https://wa.me/5511982917535?text=Ol%C3%A1%20Luiz%2C%20quero%20fazer%20o%20Raio-X%20da%206x1%20na%20minha%20empresa" target="_blank" rel="noopener">Falar com o Luiz →</a>
+  </div>
+
+  <div class="heroi">
+    <div>
+      <p class="faixa-lei">Fim da 6x1: 5x2 e 42 horas a partir de meados de dezembro de 2026.</p>
+      <p class="sobrancelha">Raio-X da 6x1 · Método Capacity</p>
+      <h1 style="margin-top:14px">Quantas pessoas a sua operação precisa com o fim da 6x1, <em>e quanto isso custa.</em></h1>
+      <p class="lead">Em 5 dias úteis depois de receber a sua escala, você sabe quantas pessoas cada setor e turno precisa hoje, com 42 horas e com 40 horas, quanto cada cenário custa por ano e quando contratar.</p>
+      <div class="acao">
+        <a class="botao" href="https://wa.me/5511982917535?text=Ol%C3%A1%20Luiz%2C%20quero%20fazer%20o%20Raio-X%20da%206x1%20na%20minha%20empresa" target="_blank" rel="noopener">Pedir o Raio-X da 6x1</a>
+        <small>A conversa de 30 minutos é sem custo.</small>
+      </div>
+    </div>
+
+    <figure class="exemplo" style="margin:0" aria-label="Exemplo fictício de resultado do Raio-X">
+      <span class="selo">Exemplo fictício</span>
+      <h3>Fábrica em 3 turnos, no pico</h3>
+      <p class="fonte">Modelo de demonstração, não é um cliente.</p>
+      <table class="tabela">
+        <thead><tr><th>Cenário</th><th class="num">Pessoas</th><th class="num">Folha a mais por ano</th></tr></thead>
+        <tbody>
+          <tr><td>Hoje (6x1, 44 h)</td><td class="num">88,8</td><td class="num">—</td></tr>
+          <tr><td>5x2 com 42 h</td><td class="num">93,2</td><td class="num mais">+ R$ 185,9 mil</td></tr>
+          <tr><td>5x2 com 40 h</td><td class="num">97,7</td><td class="num mais">+ R$ 375,0 mil</td></tr>
+        </tbody>
+      </table>
+      <p class="fonte" style="margin-top:10px">Sem contar faltas e atestados. No seu Raio-X, a conta usa a sua escala real.</p>
+    </figure>
+  </div>
+</header>
+
+<section aria-labelledby="t-muda">
+  <div class="dentro">
+    <div class="titulo-secao">
+      <p class="sobrancelha">O que muda</p>
+      <h2 id="t-muda">A lei mudou a escala. A conta de gente mudou junto.</h2>
+    </div>
+    <div class="grade">
+      <div class="cartao"><h3>Meados de dezembro de 2026</h3><p>Acaba a 6x1. A escala máxima passa a ser 5x2, com jornada máxima de 42 horas por semana, sem redução de salário.</p></div>
+      <div class="cartao"><h3>Dezembro de 2027</h3><p>A jornada máxima cai para 40 horas por semana. Cada posto que funciona 7 dias por semana passa a pedir mais gente.</p></div>
+      <div class="cartao"><h3>26,8 milhões de trabalhadores</h3><p>É quantos o Dieese estima que serão afetados. Comércio, alimentação e hospedagem estão entre os setores com mais gente em 6x1.</p></div>
+    </div>
+    <p class="fonte" style="margin-top:16px">Fontes: Emenda Constitucional 141/2026 (fim da escala 6x1), promulgada em 16/10/2026; Dieese, com base na PNAD 2025. A data exata de dezembro segue o Diário Oficial.</p>
+  </div>
+</section>
+
+<section aria-labelledby="t-metodo">
+  <div class="dentro">
+    <div class="titulo-secao">
+      <p class="sobrancelha">O Método Capacity</p>
+      <h2 id="t-metodo">Tudo vira dias de trabalho. No fim, vira número de pessoas e custo.</h2>
+    </div>
+    <div class="metodo">
+      <div class="lado">
+        <h3>Quanto o seu quadro rende de verdade</h3>
+        <ul>
+          <li>Folgas da nova escala</li>
+          <li>Férias distribuídas no ano</li>
+          <li>Treinamentos</li>
+          <li>Afastados e faltas</li>
+          <li>Rotatividade e tempo para contratar</li>
+        </ul>
+      </div>
+      <div class="lado">
+        <h3>Quanto a sua operação precisa</h3>
+        <ul>
+          <li>Movimento por dia e por turno</li>
+          <li>Picos do mês e do ano</li>
+          <li>Cobertura mínima de cada setor</li>
+          <li>Margem para ninguém estourar a jornada</li>
+        </ul>
+      </div>
+    </div>
+    <div class="credencial">
+      <p><b style="color:var(--tinta)">Por que confiar nessa conta:</b> foram 15 anos na aviação coordenando o dimensionamento de 4.900 tripulantes e de 4.200 agentes em 61 aeroportos. O Método Capacity nasceu ali e evitou R$ 340 milhões em custos entre 2016 e 2021.</p>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="t-recebe">
+  <div class="dentro">
+    <div class="titulo-secao">
+      <p class="sobrancelha">O que você recebe</p>
+      <h2 id="t-recebe">Uma resposta para levar à mesa de decisão.</h2>
+    </div>
+    <div class="grade entregas">
+      <div class="cartao"><h3>Quadro por setor e turno</h3><p>Quantas pessoas cada turno precisa hoje, com 42 horas e com 40 horas.</p></div>
+      <div class="cartao"><h3>Custo de cada cenário</h3><p>Quanto a folha sobe por ano em cada caso, com encargos.</p></div>
+      <div class="cartao"><h3>Onde falta e onde sobra</h3><p>Os turnos e setores que já estão curtos e os que têm folga hoje.</p></div>
+      <div class="cartao"><h3>O que pesa na conta</h3><p>Afastados, faltas, férias, treinamento e rotatividade, com os números da sua empresa.</p></div>
+      <div class="cartao"><h3>Calendário do ano</h3><p>Férias e treinos distribuídos mês a mês, e se a sua equipe cabe no quadro.</p></div>
+      <div class="cartao"><h3>Quando contratar</h3><p>Em que mês abrir cada vaga para a pessoa já estar pronta quando a escala mudar.</p></div>
+    </div>
+    <p style="margin-top:18px">No fim, <b style="color:var(--tinta)">uma reunião de 1 hora</b> para apresentar a conta e as decisões.</p>
+  </div>
+</section>
+
+<section aria-labelledby="t-quem">
+  <div class="dentro">
+    <div class="titulo-secao">
+      <p class="sobrancelha">Para quem</p>
+      <h2 id="t-quem">Para quem tem escala de turno e vai sentir a mudança primeiro.</h2>
+    </div>
+    <div class="setores">
+      <span>Supermercado</span><span>Varejo e lojas</span><span>Franquias</span><span>Call center</span><span>Fábrica em turnos</span><span>Restaurante</span><span>Hotel</span><span>Centro de distribuição</span><span>Saúde</span>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="t-como">
+  <div class="dentro">
+    <div class="titulo-secao">
+      <p class="sobrancelha">Como funciona</p>
+      <h2 id="t-como">Da conversa à conta pronta em uma semana.</h2>
+    </div>
+    <div class="passos">
+      <div class="passo"><span class="quando">Primeiro</span><h3>Conversa</h3><p>30 minutos, sem custo, para entender a sua operação e dizer se o Raio-X faz sentido.</p></div>
+      <div class="passo"><span class="quando">Depois</span><h3>Você manda a escala</h3><p>Por função e turno, sem nome nem CPF. Sigilo assinado antes de qualquer dado.</p></div>
+      <div class="passo"><span class="quando">5 dias úteis</span><h3>A conta pronta</h3><p>Quadro, custo, calendário e plano de contratação, apresentados numa reunião de 1 hora.</p></div>
+    </div>
+    <p class="fonte" style="margin-top:18px">Atendo no máximo 4 empresas por mês.</p>
+  </div>
+</section>
+
+<section aria-labelledby="t-faq">
+  <div class="dentro">
+    <div class="titulo-secao">
+      <p class="sobrancelha">Perguntas frequentes</p>
+      <h2 id="t-faq">O que os donos costumam perguntar.</h2>
+    </div>
+    <details><summary>Preciso trocar o meu sistema de ponto ou de escala?</summary><p>Não. Eu uso a escala que você já tem, numa planilha ou na exportação do sistema. Nada muda no seu dia a dia até você decidir.</p></details>
+    <details><summary>Quem vê os meus dados?</summary><p>Só eu. A conta é feita por função e turno, sem nome nem CPF, e o sigilo é assinado antes de você mandar qualquer coisa.</p></details>
+    <details><summary>Quanto custa?</summary><p>Depende do tamanho da operação. Na conversa de 30 minutos, que é sem custo, eu digo se o Raio-X faz sentido e quanto fica para o seu caso.</p></details>
+    <details><summary>A lei já vale? Faz sentido calcular agora?</summary><p>A 5x2 com 42 horas vale a partir de meados de dezembro de 2026, e as 40 horas em dezembro de 2027. Calcular antes deixa você decidir com calma, em vez de improvisar a escala na última semana.</p></details>
+  </div>
+</section>
+
+<section class="fecho" aria-labelledby="t-fecho">
+  <div class="dentro">
+    <div>
+      <h2 id="t-fecho">Quantas pessoas você tem em escala hoje?</h2>
+      <p>Me conta. Em 30 minutos eu digo se o Raio-X da 6x1 faz sentido para você.</p>
+    </div>
+    <a class="botao" href="https://wa.me/5511982917535?text=Ol%C3%A1%20Luiz%2C%20quero%20fazer%20o%20Raio-X%20da%206x1%20na%20minha%20empresa" target="_blank" rel="noopener">Pedir o Raio-X da 6x1</a>
+  </div>
+</section>
+
+<footer class="dentro">
+  <span>Raio-X da 6x1 · Método Capacity · Capacity Case · Luiz Amo</span>
+  <a href="../">capacitycase.com.br</a>
+</footer>
+
+<a class="barra-whats" href="https://wa.me/5511982917535?text=Ol%C3%A1%20Luiz%2C%20quero%20fazer%20o%20Raio-X%20da%206x1%20na%20minha%20empresa" target="_blank" rel="noopener">Pedir o Raio-X da 6x1 pelo WhatsApp</a>
+
+<script>
+/* Cada botão de WhatsApp conta um clique_whatsapp no Analytics (página 6x1), com a origem; a origem também vai na mensagem: "(vim pelo instagram)". */
+(function () {
+  var origem = '', conteudo = '';
+  try { var q = new URLSearchParams(location.search); origem = q.get('utm_source') || ''; conteudo = q.get('utm_content') || ''; } catch (e) {}
+  var lugares = ['cabecalho', 'topo', 'fecho', 'barra_celular'];
+  document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function (a, i) {
+    if (origem) a.href = a.href + encodeURIComponent(' (vim pelo ' + origem + ')');
+    a.addEventListener('click', function () {
+      try { gtag('event', 'clique_whatsapp', { pagina: '6x1', lugar: lugares[i] || ('botao_' + (i + 1)), origem: origem || 'direto', conteudo: conteudo || 'nenhum' }); } catch (e) {}
+    });
+  });
+})();
+</script>
+</body>
+</html>
