@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Luiz Amo · Dimensionamento e custo da operação | Capacity Case</title>
-<meta name="description" content="Fim da 6x1: quantas pessoas a sua operação precisa com 42 e 40 horas, e quanto custa. Raio-X da 6x1 em 5 dias úteis. 15 anos dimensionando equipes na aviação. Conversa de 30 minutos sem custo.">
-<meta property="og:title" content="Quantas pessoas a sua operação precisa, e quanto custa · Luiz Amo | Capacity Case">
-<meta property="og:description" content="Fim da 6x1: o Raio-X mostra o quadro por turno com 42 e 40 horas e o custo de cada cenário, em 5 dias úteis.">
+<title>Luiz Amo · Eficiência de operações e Torre de Controle com IA | Capacity Case</title>
+<meta name="description" content="Junto os dados que a sua empresa já tem, mostro onde você está perdendo dinheiro e deixo uma Torre de Controle que diz o que fazer. 19 anos de operação, agora com IA. Conversa de 30 minutos sem custo.">
+<meta property="og:title" content="Eu acho o dinheiro que a sua operação perde · Luiz Amo | Capacity Case">
+<meta property="og:description" content="São 19 anos de operação, agora com IA: em semanas, não em meses. Conversa de 30 minutos sem custo.">
 <meta property="og:image" content="https://capacitycase.com.br/og-image.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://capacitycase.com.br/">
@@ -269,6 +269,15 @@ details p { margin-top: 10px; color: var(--texto); max-width: 95ch; }
   .passo::before { font-size: 1.8rem; }
   .hoje svg { max-height: 13rem; }
 }
+/* Conselho 22/12: contraste das sobrancelhas, botão no meio da página (no celular a barra fixa já resolve) e cartões mais compactos */
+.sobrancelha, .cab .sobrancelha { color: var(--ouro-tinta); font-size: .78rem; }
+.papel .quem { color: var(--ouro-tinta); }
+.cta-meio { margin-top: 28px; }
+@media (max-width: 700px) {
+  .cta-meio { display: none; }
+  section[aria-labelledby="t-escapa"] .grade { gap: 10px; }
+  section[aria-labelledby="t-escapa"] .cartao { padding: 16px; gap: 6px; }
+}
 </style>
 </head>
 <body>
@@ -277,16 +286,15 @@ details p { margin-top: 10px; color: var(--texto); max-width: 95ch; }
   <div class="barra">
     <span class="logo"><img src="assets/icone-dourado.png" alt="" class="logo-ic"><img src="assets/wordmark-branco.png" alt="Capacity Case" class="logo-wm"></span>
     <div class="barra-dir">
-      <span class="sobrancelha esconde-cel">Método · Luiz Amo</span>
+      <span class="sobrancelha esconde-cel">Método Capacity, agora com IA</span>
       <a class="pill" href="https://wa.me/5511982917535?text=Ol%C3%A1%20Luiz%2C%20quero%20conversar%20sobre%20a%20minha%20empresa" target="_blank" rel="noopener">Falar com o Luiz →</a>
     </div>
   </div>
   <div class="heroi">
     <div>
-      <p class="faixa-6x1" style="display:inline-block;margin:0 0 14px;padding:6px 14px;border-radius:999px;background:#f6ebd2;color:#111827;font-weight:600;font-size:.95rem">Fim da 6x1: a escala 5x2 de 42 horas vale a partir de meados de dezembro de 2026.</p>
       <p class="sobrancelha quem-topo"><img src="assets/luiz-retrato-escritorio.jpg" alt="" class="avatar">Luiz Amo · Capacity Case</p>
-      <h1 style="margin-top:14px">Quantas pessoas a sua operação precisa, e quanto isso custa. <em>Faço essa conta há 19 anos.</em></h1>
-      <p class="lead">15 anos na aviação: coordenei o dimensionamento de 4.900 tripulantes e de 4.200 agentes em 61 aeroportos. No Raio-X da 6x1, faço essa conta na sua operação em 5 dias úteis: quantas pessoas cada turno precisa hoje, com 42 horas e com 40 horas, e quanto cada cenário custa por ano.</p>
+      <h1 style="margin-top:14px">Descubro onde a sua operação perde dinheiro. <em>São 19 anos de operação, agora com IA: em semanas, não em meses.</em></h1>
+      <p class="lead">Junto os dados que a sua empresa já tem, mostro o que está escapando e deixo uma Torre de Controle: uma tela com 3 a 5 números e a ação sugerida para cada um.</p>
     </div>
     <div class="acao">
       <div class="provas" aria-label="Trajetória">
@@ -295,8 +303,8 @@ details p { margin-top: 10px; color: var(--texto); max-width: 95ch; }
         <div><b>Mais de R$ 12 milhões</b><span>gerados em 2 anos na logística</span></div>
         <div><b>19 anos</b><span>de operação</span></div>
       </div>
-      <a class="botao" data-raio-x="1" href="https://wa.me/5511982917535?text=Ol%C3%A1%20Luiz%2C%20quero%20fazer%20o%20Raio-X%20da%206x1%20na%20minha%20empresa" target="_blank" rel="noopener">Fazer o Raio-X da 6x1</a>
-      <small>A conversa de 30 minutos é sem custo. Eu digo se faz sentido para você. <a href="6x1/" style="color:#7a5a10;font-weight:600;white-space:nowrap">Ver como funciona o Raio-X →</a></small>
+      <a class="botao" href="https://wa.me/5511982917535?text=Ol%C3%A1%20Luiz%2C%20quero%20conversar%20sobre%20a%20minha%20opera%C3%A7%C3%A3o" target="_blank" rel="noopener">Conversar sobre a minha operação</a>
+      <small>A conversa de 30 minutos é sem custo. Eu digo se faz sentido para você.<br>A 6x1 acabou em 16/12. Sua escala já está em 42 horas? <a href="6x1/" style="color:#7a5a10;font-weight:600;white-space:nowrap">Veja o Raio-X da 6x1 →</a></small>
     </div>
   </div>
 
@@ -344,7 +352,6 @@ details p { margin-top: 10px; color: var(--texto); max-width: 95ch; }
           <div><span>Estoque</span><span class="st at">Atenção</span></div>
           <div><span>A receber</span><span class="st dv">Desvio</span></div>
           <div><span>Margem</span><span class="st ok">No rumo</span></div>
-          <div><span>Despesas</span><span class="st ok">No rumo</span></div>
         </div>
       </div>
       <div class="ia-avisa"><i>IA</i><span><b>A IA avisa:</b> 4 clientes que compravam todo mês não compram há 45 dias.</span></div>
@@ -352,7 +359,7 @@ details p { margin-top: 10px; color: var(--texto); max-width: 95ch; }
     </div>
   </div>
   <div class="rodape-vitrine">
-    <div class="setores escuro" aria-label="Já montei para"><span class="rotulo">Já montei para</span>
+    <div class="setores escuro" aria-label="Setores em que já trabalhei"><span class="rotulo">Setores em que já trabalhei</span>
     <span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h13l-1.5 7a2 2 0 0 1-2 1.5H6.5a2 2 0 0 1-2-1.5z"/><path d="M16 9.5l5-3M10 19.5v1.5M7.5 19v1"/></svg>Fundição</span>
     <span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h11v10H2zM13 9.5h4l3.5 3.5v3H13"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="16.5" cy="17.5" r="1.8"/></svg>Distribuidora</span>
     <span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>Corretora de seguros</span>
@@ -366,18 +373,33 @@ details p { margin-top: 10px; color: var(--texto); max-width: 95ch; }
 
 
 
+<section class="dentro" aria-labelledby="t-escapa">
+  <div class="cab">
+    <p class="sobrancelha">Onde o dinheiro escapa</p>
+    <h2 id="t-escapa">Eu acho o dinheiro que já é seu e que você não está vendo.</h2>
+    <p>São quatro perguntas. Faço as mesmas em qualquer operação, e a resposta quase sempre já está nos seus dados.</p>
+  </div>
+  <div class="grade">
+    <div class="cartao"><h3>O que você não cobra?</h3><p>Serviço prestado que não virou fatura, contrato cobrado do jeito errado, preço que parou no tempo.</p></div>
+    <div class="cartao"><h3>O que você paga à toa?</h3><p>Cobrança duplicada, contrato que ninguém usa, sistema que faz o mesmo que outro.</p></div>
+    <div class="cartao"><h3>O que está parado?</h3><p>Fatura presa por falta de um papel, cliente que comprava e sumiu, estoque sem giro.</p></div>
+    <div class="cartao"><h3>O que está mal dimensionado?</h3><p>Equipe sobrando num horário e faltando em outro, hora extra que virou rotina.</p></div>
+  </div>
+  <a class="botao cta-meio" href="https://wa.me/5511982917535?text=Ol%C3%A1%20Luiz%2C%20quero%20conversar%20sobre%20a%20minha%20opera%C3%A7%C3%A3o" target="_blank" rel="noopener">Conversar sobre a minha operação</a>
+</section>
+
 <section class="dentro" aria-labelledby="t-como">
   <div class="cab">
     <p class="sobrancelha">Como eu trabalho</p>
-    <h2 id="t-como">Três papéis. Você não precisa contratar um time de tecnologia.</h2>
-    <p>Hoje a inteligência artificial faz o trabalho técnico pesado. O que faz diferença é saber o que pedir e para quê.</p>
+    <h2 id="t-como">O método eu aprendi na operação. A IA faz ele caber na sua empresa.</h2>
+    <p>O que antes pedia meses e um time inteiro hoje sai em semanas. A IA responde rápido. O que faz diferença é saber o que perguntar.</p>
   </div>
   <div class="grade">
     <div class="cartao papel">
       <span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="6" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="12" cy="18" r="2.2"/><path d="M7.2 6h9.6M17.8 8L13.2 16M6.2 8l4.6 8"/></svg></span>
       <span class="quem">Eu</span>
       <h3>Entendo o negócio e o processo</h3>
-      <p>Mapeio como a operação roda por trás, decido o que vem primeiro e traduzo o negócio em números que fazem sentido.</p>
+      <p>Mapeio como a operação roda por trás, faço as perguntas certas e traduzo o negócio em poucos números que ajudam a decidir.</p>
     </div>
     <div class="cartao papel">
       <span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3l1.8 5.2L18 10l-5.2 1.8L11 17l-1.8-5.2L4 10l5.2-1.8z"/><path d="M19 15l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg></span>
@@ -421,8 +443,8 @@ details p { margin-top: 10px; color: var(--texto); max-width: 95ch; }
   </div>
   <div class="passos">
     <div class="passo"><h3>Conversa</h3><span class="prazo">30 minutos, sem custo</span><p>Você me conta quais sistemas usa e quais decisões quer tomar com mais segurança.</p></div>
-    <div class="passo"><h3>Raio-X</h3><span class="prazo">cerca de 1 semana</span><p>Defino o que a torre lê, junta e cria, e quais números vão aparecer na tela.</p></div>
-    <div class="passo"><h3>Torre no ar</h3><span class="prazo">em semanas</span><p>O time passa a usar todo dia. Eu acompanho e ensino IA no caminho.</p></div>
+    <div class="passo"><h3>Raio-X</h3><span class="prazo">cerca de 1 semana</span><p>Leio a empresa pelos dados e entrego uma página: onde o dinheiro escapa, se a equipe está do tamanho certo e quais números vão para a torre.</p></div>
+    <div class="passo"><h3>Torre no ar</h3><span class="prazo">em semanas</span><p>De 3 a 5 números na tela, cada um com a ação sugerida. O time passa a usar todo dia, e eu acompanho.</p></div>
     <div class="passo final"><h3>Seu time assume</h3><span class="prazo">ao longo do acompanhamento</span><p>A pessoa que eu treinei passa a cuidar da torre. Eu sigo por perto para evoluir o que precisar.</p></div>
   </div>
 </section>
@@ -504,6 +526,8 @@ details p { margin-top: 10px; color: var(--texto); max-width: 95ch; }
   <details><summary>Vou ter que trocar os sistemas que já uso?</summary><p>Não. A torre lê o que já funciona e junta o que está espalhado. Eu só crio o que falta.</p></details>
   <details><summary>Quem fica com os dados e com o sistema?</summary><p>A sua empresa. Os dados e o sistema ficam nas contas da empresa. Você não fica refém de ninguém.</p></details>
   <details><summary>E se um dia você sair?</summary><p>A torre continua. Desde o começo eu treino alguém do seu time para cuidar dela no dia a dia.</p></details>
+  <details><summary>Você é especialista em IA?</summary><p>Eu trabalho com operação. A IA é a ferramenta que me deixa entregar rápido. O que ela não sabe é qual pergunta fazer, e isso eu aprendi na operação.</p></details>
+  <details><summary>Você faz DRE e contabilidade?</summary><p>Não é o meu foco. A torre mostra o básico do financeiro: quem pagou, quem atrasou e o que falta cobrar. Para o DRE completo, eu indico um profissional da área.</p></details>
   <details><summary>Preciso entender de IA ou de tecnologia?</summary><p>Não. Você precisa saber quais decisões quer tomar. A parte técnica é comigo e com a IA.</p></details>
   <details><summary>A torre serve para a minha empresa?</summary><p>A torre faz mais sentido a partir de R$ 500 mil de faturamento por mês, quando o dono já não acompanha tudo de cabeça e a informação está espalhada em vários sistemas e planilhas. Se a sua empresa está chegando lá, vale conversar também.</p></details>
   <details><summary>Quanto custa?</summary><p>Cada empresa tem um valor, porque depende do tamanho da operação e do que a torre precisa ler, juntar e criar. Na conversa de 30 minutos eu entendo o seu caso e já digo uma faixa para ele.</p></details>
@@ -512,8 +536,8 @@ details p { margin-top: 10px; color: var(--texto); max-width: 95ch; }
 
 <section class="fim" aria-labelledby="t-fim"><div class="dentro" style="padding-block:64px">
   <div class="fim-texto">
-  <h2 id="t-fim">Quantos sistemas você abre para saber como está a sua empresa?</h2>
-  <p>Me conta. Em 30 minutos eu digo se uma torre faz sentido para você.</p>
+  <h2 id="t-fim">Onde a sua operação está perdendo dinheiro?</h2>
+  <p>Me conta como ela funciona hoje. Em 30 minutos eu digo se uma torre faz sentido para você.</p>
   </div>
   <div class="fim-acao">
   <a class="botao" href="https://wa.me/5511982917535?text=Ol%C3%A1%20Luiz%2C%20quero%20conversar%20sobre%20a%20minha%20empresa" target="_blank" rel="noopener">Conversar pelo WhatsApp</a>
@@ -536,7 +560,7 @@ details p { margin-top: 10px; color: var(--texto); max-width: 95ch; }
   /* quem vem das postagens da 6x1 (utm_content c360-*) chega com a mensagem do Raio-X da 6x1 em todos os botões */
   var veioDa6x1 = conteudo.indexOf('c360') === 0;
   var RAIOX = encodeURIComponent('Olá Luiz, vi o post sobre a 6x1 e quero fazer o Raio-X da 6x1 na minha empresa');
-  var lugares = ['topo', 'heroi', 'fim', 'barra_celular'];
+  var lugares = ['topo', 'heroi', 'escapa', 'fim', 'barra_celular'];
   document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function (a, i) {
     if (veioDa6x1) a.href = 'https://wa.me/5511982917535?text=' + RAIOX;
     if (origem) a.href = a.href + encodeURIComponent(' (vim pelo ' + origem + ')');
